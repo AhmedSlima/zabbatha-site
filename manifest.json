@@ -1,0 +1,42 @@
+{
+    "name": "ظبّطها | شغل يناسب وقتك",
+    "short_name": "ظبّطها",
+    "start_url": ".",
+    "scope": ".",
+    "display": "standalone",
+    "dir": "rtl",
+    "lang": "ar",
+    "background_color": "#f6f7f4",
+    "theme_color": "#1b7a43",
+    "description": "منصة ورديات العمل بالساعات: شغل يناسب وقتك، وردية وردية. نسخة تجريبية.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "categories": [
+        "business",
+        "productivity"
+    ],
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

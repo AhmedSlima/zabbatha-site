@@ -1,0 +1,18 @@
+# ظبّطها (Zabbatha)
+
+> Zabbatha (ظبّطها) is an Arabic (Egyptian) hourly-shift work platform:
+> workers find shifts that fit their time, employers (venues, restaurants, or
+> people who need a worker for a home task) publish shifts and review
+> applicants. Current status: local development preview; no real shifts or
+> payments.
+
+## Product
+- One sign-in form (phone or email); the role comes from the database.
+- Roles: Worker, Employer. Admin exists only via a private server-side
+  bootstrap and has no public entry point.
+- Interfaces: installable PWA (web app) backed by an ASP.NET Core API.
+
+## Links
+- Web app: https://ahmedslima.github.io/zabbatha-site/ (live on Render free tier)
+- Source: https://github.com/AhmedSlima/zabbatha (private during development;
+  repo rename to the new brand is the owner's decision)

@@ -1,0 +1,6 @@
+# Zabbatha (ظبّطها) — development preview.
+User-agent: *
+Allow: /
+
+# Replace with the final domain at go-live.
+Sitemap: https://ahmedslima.github.io/zabbatha-site/sitemap.xml
